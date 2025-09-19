@@ -25,5 +25,5 @@ Untuk menjalankan program ini, ikuti langkah-langkah berikut:
 1. Clone repository dari GitHub:
    ```bash
    git clone https://github.com/NurlailaAli/NurlailaAli-pemrograman-mobile-tugas-conditional-Nurlaila-Ali-07352311169.git
-2. Masuk ke folder project: cd TugasII-Conditional/src
+2. Masuk ke folder project: cd ~/Documents/KULIAH/TugasII-Conditional/src
 3. Jalankan program dengan perintah: dart tugas.dart
