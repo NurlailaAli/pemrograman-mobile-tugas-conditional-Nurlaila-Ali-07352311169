@@ -1,0 +1,29 @@
+# Tugas II - Conditional (Dart)
+
+## Identitas Mahasiswa
+- **Nama** : **Nurlaila Ali**
+- **NIM**  : **07352311169**
+
+---
+
+## Deskripsi Singkat Program
+Program ini dibuat dengan bahasa **Dart** untuk:
+- Meminta input nilai dari pengguna.
+- Memvalidasi agar inputan dari pengguna hanya berupa angka 0–100.
+- Menentukan grade berdasarkan nilai yang dimasukkan oleh pengguna:
+  - A (80–100)
+  - B (70–79)
+  - C (60–69)
+  - D (50–59)
+  - E (< 50)
+
+---
+
+## Cara Menjalankan Program
+Untuk menjalankan program ini, ikuti langkah-langkah berikut:
+
+1. Clone repository dari GitHub:
+   ```bash
+   git clone https://github.com/NurlailaAli/NurlailaAli-pemrograman-mobile-tugas-conditional-Nurlaila-Ali-07352311169.git
+2. Masuk ke folder project: cd TugasII-Conditional/src
+3. Jalankan program dengan perintah: dart tugas.dart
